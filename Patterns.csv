@@ -64,6 +64,7 @@
 <0> is unable to <1> <2>!,<0> no puede <1> <2>!,<0> is niet in staat om te <1> <2>!,<0> قادر نیست که <1> <2> کند!,<0> غير قادر على أن <1> <2>!
 <0> is uncertain whether <1> <2>!,<0> no está seguro de si <1> <2>!,<0> weet niet zeker of <1> <2>!,<0> مطمئن نیست که آیا <1> <2>!,<0> غير متأكد مما إذا كان <1> <2>!
 <0> is willing to <1> <2>!,<0> está dispuesto A <1> <2>!,<0> is bereid om te <1> <2>!,<0> مایل است که <1> <2> کند!,<0> على استعداد لـ <1> <2>!
+<0> Invoice,Factura de <0>,Verkaufs<0>,فاکتور <0>,فاتورة <0>
 <0> me your <1>,<0> envíame tu <1>,<0> stuur mij jouw <1>,<1> خود را به من <0>,<0> أرسل لي <1> الخاص بك
 <0> might <1> <2> <3>!,¡Es posible que <0> <1> <2> <3>!,<0> zou kunnen <1> <2> <3>!,ممکن است <0> <1> <2> <3> کند!,قد <1> <2> <3> <0>!
 <0> might <1> <2>!,¡Es posible que <0> <1> <2>!,<0> zou kunnen <1> <2>!,ممکن است <0> <1> <2> کند!,قد <1> <0> <2>!
@@ -193,6 +194,7 @@ Request an <0>,Solicitar un <0>,Fordern Sie einen <0> an,درخواست <0>,طل
 Reset your <0>,Restablece tu <0>,Reset jouw <0>,<0> خود را بازنشانی کن,أعد تعيين <0> الخاص بك
 Resume <0><1>,Continuar <0><1>,Weiter <0><1>,ادامه <0><1>,متابعة <0><1>
 Return <0><1>,Atrás <0><1>,Zurück <0><1>,برگشت <0><1>,العودة <0><1>
+Return <0>,Atrás <0>,Zurück <0>,بازگرداندن <0>,العودة <0>
 Ring <0>,Anillo <0>,Ring <0>,حلقه <0>,خاتم <0>
 Save the <0>,Guarda el <0>,Sla het <0> op,<0> را ذخیره کن,احفظ الـ <0>
 Search for <0>,Busca <0>,Zoek naar <0>,جستجو برای <0>,ابحث عن <0>
@@ -210,6 +212,7 @@ Share <0> with <1>,Comparte <0> con <1>,Deel <0> met <1>,<0> را با <1> به 
 Share your <0> with <1>!,¡Comparte tu <0> con <1>!,Deel jouw <0> met <1>!,<0> خود را با <1> به اشتراک بگذار!,شارك <0> الخاص بك مع <1>!
 Show <0> to <1>,Muestra <0> a <1>,Toon <0> aan <1>,<0> را به <1> نشان بده,أرِ <0> إلى <1>
 Show your <0> to <1>!,¡Muestra tu <0> a <1>!,Toon jouw <0> aan <1>!,<0> خود را به <1> نشان بده!,أرِ <0> الخاص بك إلى <1>!
+See other <0>,Ver otras <0>,Siehe weitere <0>,مشاهده سایر <0>,اطلع على <0> الأخرى
 "Sorry, there was an error on <0>.","Lo siento, hubo un error en <0>.","Sorry, er was een fout op <0>.","متأسفیم، خطایی در <0> رخ داد.","عذراً، حدث خطأ في <0>."
 Start the <0>,Inicia el <0>,Start de <0>,<0> را شروع کن,ابدأ الـ <0>
 Stop the <0>,Detén el <0>,Stop de <0>,<0> را متوقف کن,أوقف الـ <0>
@@ -253,6 +256,7 @@ Try to <0> <1>!,¡Intenta <0> <1>!,Probeer <0> <1>!,سعی کن <0> <1> کنی!,
 Update <0><1>,Cambiar <0><1>,Ändern <0><1>,تغییر <0><1>,تغيير <0><1>
 Update your <0> using the <1>,Actualiza tu <0> usando el <1>,Werk jouw <0> bij met de <1>,<0> خود را با استفاده از <1> به روزرسانی کنید,قم بتحديث <0> الخاص بك باستخدام الـ <1>
 Upload your <0>,Sube tu <0>,Upload jouw <0>,<0> خود را بارگذاری کن,قم بتحميل <0> الخاص بك
+Value <0>%,Valor <0>%,Wert <0>%,به ارزش <0>%,القيمة <0>%
 View your <0>,Ver tu <0>,Bekijk jouw <0>,<0> خود را مشاهده کن,اعرض <0> الخاص بك
 Warn <0> to <1>,Advierte a <0> que <1>,Waarschuw <0> om te <1>,به <0> هشدار بده که <1>,حذر <0> أن <1>
 When will <0> <1>?,¿Cuándo <0> va a <1>?,Wanneer zal <0> <1>?,چه زمانی <0> خواهد <1>؟,متى سيقوم <0> بـ <1>؟

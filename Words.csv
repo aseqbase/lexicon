@@ -166,6 +166,7 @@ Female,Señor,Herr,خانم,سيده
 Finished,Terminado,Beendet,پایان یافته,انتهى
 First,Primero,Vorname,اولین,الأول
 Forum,Tenemos éxito,Forum,انجمن,المجتمع
+Free,Gratis,Frei,رایگان,حر
 g,Cálido,Warm,گرم,دافيء
 Gender,Género,Geschlecht,جنسیت,جنس
 GMS,GMS,GMS,جی ام اس,جي إم إس
@@ -195,6 +196,7 @@ Information,Información,Information,اطلاعات,معلومة
 Informations,Información,Information,اطلاعات,معلومة
 Input,Aporte,Eingang,ورودی,مدخل
 Inputs,Entradas,Eingänge,ورودی ها,المدخلات
+Initializing,Inicializando,Initialisierung,آماده سازی,تهيئة
 IRMS,Irams,Irams,آی آرام اس,إيرامز
 IRR,IRR,IRR,ریال,ریال ایران
 IRT,IRT,IRT,تومان,تومان
@@ -307,7 +309,7 @@ Retry,Rever,Wiederholen,تلاش مجدد,إعادة المحاولة
 Return,Atrás,Zurück,برگشت,خلف
 Rials,Riáls,Rials,ریال,ریال ایران
 Route,Ruta,Route,مسیر,طريق
-s,Artículos de segunda clase,Sekunden,ثانیه,ثواني
+s,s,Sekunden,ثانیه,ثواني
 Schedule,Calendario,Planen,برنامه زمانی,جدولة
 Score,Puntaje,Punktzahl,نمره,نتيجة
 Search,Buscar,Suchen,جستجو,بحث
@@ -2830,7 +2832,7 @@ Tavern-Keeper,Yo vendo.,Ich verkaufe.,میفروش,انا أبيع.
 Taw,Jugando a las canicas,Murmeln spielen,تیله بازی کردن,لعب الكرات الزجاجية
 Tawie,Rienda suelta,Lockerer Zügel,سست مهار,لجام فضفاض
 Tawny,Color trigo,Weizenfarbe,برنگ گندم,لون القمح
-Tax,Impuestos,Besteuerung,مالیات وضع,الضرائب
+Tax,Impuestos,Besteuerung,مالیات,الضرائب
 Taxable,Imponible,Steuerpflichtig,مشمول مالیات,خاضع للضريبة
 Taxation,Impuestos,Besteuerung,مالیات بندی,الضرائب
 Taxi,Taxi,Taxi,تاکسی,تاكسي
