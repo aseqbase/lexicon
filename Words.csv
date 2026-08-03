@@ -177,6 +177,8 @@ Greeting,Saludo,Gruß,با احترام,تحية
 Group,Grupo,Gruppe,گروه,المجموعات
 Groups,Grupos,Gruppen,گروه ها,المجموعات
 Guest,Importante,Gäste,مهمان,الضيف
+Guideline,Pauta,Richtlin,دستورالعمل,إرشاد
+Guidelines,Pautas,Richtlinien,دستورالعمل ها,إرشادات
 h,Reloj,Uhr,ساعت,ساعة
 Handbook,Tu libro es nuestra guía,Handbuch,کتابچه راهنما,الأدلة
 He,Él,Er,او,هو
@@ -603,13 +605,13 @@ Sign,Firmar,Zeichen,نشانه,لافتة
 Sign In,Entrada al sistema,Anmelden,ورود به سیستم,تسجيل الدخول
 Sign Out,Salir del sistema,Abmelden,خروج از سیستم,تسجيل الخروج
 Sign Up,Regístrate ahora,Registrieren,ثبت نام,تسجيل
-Signal,Hacer un sonido al señalar,Einen Ton erzeugen durch Zeigen,بااشارهصدا زدن,إصدار صوت عن طريق الإشارة
+Signal,Señal,Signal,سیگنال,إشارة
 Signatory,Signatario,Unterzeichner,امضا کننده,الموقع
 Signatur,Autenticidad,Authentizität,صحه,أصالة
 Signature,Aprobación,Billigung,امضا,تَأيِيد
 Signed,Firmado,Unterzeichnet,امضاء شده,تم التوقيع
 Significant,Notable,Bemerkenswert,قابل توجه,مميز
-Signify,Para explicarlo bien,Um es gut zu erklären,باشاره فهماندن,للتوضيح جيدا
+Signify,Significar,Bedeuten,دلالت,دلالة
 Signs,Síntomas,Symptome,علائم,أعراض
 Sike,Corriente de agua,Wasserstrahl,جوی آب,مجرى مائي
 Silage,Qasil verde,Grüner Qasil,قصیل سبز,القصيل الأخضر
@@ -2369,7 +2371,7 @@ Suppliant,Peticionario,Antragsteller,متضرع,مقدم الطلب
 Supplicant,Mendigo,Bettler,ملتمس,متسول
 Supplicate,Comodidad,Komfort,استرحام,راحة
 Supplication,Oración,Gebet,صلات,الصلاة
-Supplier,Gerente de suministros,Materialmanager,متصدی ملزومات,مدير الإمدادات
+Supplier,Gerente de suministros,Materialmanager,تامین کننده,مدير الإمدادات
 Supplies,Lo esencial,Grundausstattung,ملزومات,الأساسيات
 Supply,Preparación,Vorbereitung,تهیه,تحضير
 Support,Apoyo,Unterstützung,پشتیبانی کردن,يدعم
@@ -3612,7 +3614,7 @@ Toxin,droga tóxica,Giftiges Medikament,داروی سمی,المخدرات ال�
 Toy,Juguete,Spielzeug,اسباب بازی,لعبة
 Trabeculate,Vara,Stange,میله دار,عصا
 Trablos,Trípoli,Tripolis,طرابلس,طرابلس
-Trace,Redondo,Runden,گرد,دائري
+Trace,Redondo,Runden,ردیابی,دائري
 Traceable,Rastreable,Verfolgbar,قابل تعقیب,قابلة للتتبع
 Tracer,Cartógrafo,Kartograph,نقشه کش,رسام خرائط
 Traces,Obras,Werke,آثار,أعمال

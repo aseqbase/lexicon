@@ -218,6 +218,7 @@ High Bid And Low Bid,Oferta Alta Y Oferta Baja,Höchstgebot Und Niedrigstgebot,�
 Hit Over The Head,Golpe En La Cabeza,Über Den Kopf Schlagen,ضربه به بالای سر,ضربة على الرأس
 Hold Of A Ship,Bodega De Un Barco,Laderaum Eines Schiffes,نگه داشتن کشتی,عنبر السفينة
 Hold On A Minute,Espera Un Minuto,Warte Mal Eine Minute,یک دقیقه صبر کن,انتظر دقيقة واحدة
+How did you find this item?,¿Cómo encontraste este artículo?,Wie haben Sie diesen Artikel gefunden?,چطور این محصول را پیدا کردید؟,كيف عثرت على هذا المنتج؟
 HTTP <0><1><0> Not Found,HTTP <0><1><0> No encontrado,HTTP <0><1><0> Nicht gefunden,HTTP <0><1><0> یافت نشد,HTTP <0><1><0> غير موجود
 "I agree to all the <0>, by submitting this form!",¡Acepto todos los términos y condiciones al <0> este formulario!,"Ich stimme allen <0> zu, indem ich dieses Formular absende!","با تایید این فرم، اعلام میدارم که با تمامی <0> موافق هستم.","أوافق على جميع الشروط المذكورة أعلاه، من خلال تقديم هذه الاستمارة!"
 I don't have an account!,¡No tengo una cuenta!,Ich habe kein Konto!,من حساب کاربری ندارم!,ليس لدي حساب!
@@ -272,6 +273,7 @@ Leave a message,¡Déjanos un mensaje!,Hinterlasse uns eine Nachricht!,پیام�
 Leave a message to Us!,¡Envíanos un mensaje!,Hinterlassen Sie uns eine Nachricht!,برای ما پیام بگذارید!,اترك لنا رسالة!
 Leave Your Comment About This <0> Here!,¡Deja Tu Comentario Sobre Este <0> Aquí!,Hinterlassen Sie Hier Ihren Kommentar Zu Diesem <0>!,نظر خود را درباره این <0> اینجا بنویسید!,اترك تعليقك حول هذه <0>!
 Leave Your Thought,Deja Tu Pensamiento,Hinterlassen Sie Ihre Gedanken,ایده ات را بیان کن,اترك فكرتك
+Leave Your Idea,Deja Tu Pensamiento,Hinterlassen Sie Ihre Gedanken,نظر بدید,اترك فكرتك
 Liar Is Gods Enemy','El Mentiroso Es Enemigo De Dios',Lügner Ist Gottes Feind‘,دروغگو دشمن خداست,الكذاب عدو الله
 Liar Is God'S Enemy,,,دروغگو دشم خداست,
 Lid Of A Can,Tapa De Una Lata,Deckel Einer Dose,درب قوطی,غطاء علبة
@@ -574,12 +576,16 @@ You can not <0> by this <1>,No puedes <0> por estos <1>,Sie können nicht <0> du
 You can not <0> this item!,¡No puedes <0> este artículo!,Sie können diesen Artikel nicht <0>!,شما امکان <0> این مورد را ندارید!,لا يمكنك <0> هذا العنصر!
 You do not have enough access to this action!,¡No tienes suficiente acceso para realizar esta operación!,"Sie verfügen nicht über ausreichende Zugriffsrechte, um diesen Vorgang auszuführen!",شما دسترسی کافی برای انجام این عملیات را ندارید!,ليس لديك القدرة الكافية على إجراء هذه العملية!
 You have enough balance in your wallet!,¡Tienes suficiente saldo en tu billetera!,Sie haben ausreichend Guthaben in Ihrem Wallet!,شما موجودی کافی در کیف پول خود دارید,لديك رصيد كافٍ في محفظتك!
+You haven't selected anything yet!,¡Aún no has seleccionado nada!,Sie haben noch nichts ausgewählt!,هنوز هیچ چیزی به سبدت اضافه نکردی!,لم تقم باختيار أي شيء بعد!
 You signed out successfully!,¡Has cerrado sesión exitosamente!,Sie haben sich erfolgreich abgemeldet!,شما با موفقیت از سیستم خارج شدید!,لقد قمت بتسجيل الخروج بنجاح!
 Your <0> <1> successfully!,¡El <0> se <1> correctamente!,Die <0> wurde <1> gefunden!,<0> مورد نظر شما با موفقیت <1> شد!,تم <1> على <0> بنجاح!
 Your <0> is <1> <2>!,¡El <0> se <1> <2>!,Die <0> wurde <1> <2>!,<0> مورد نظر شما <1> <2> است!,تم <1> على <0> <2>!
 Your <0> is <1> successfully!,¡El <0> se <1> correctamente!,Die <0> wurde <1> gefunden!,<0> مورد نظر شما با موفقیت <1> شد!,تم <1> على <0> بنجاح!
 Your <0> is <1>!,¡El <0> se <1>!,Die <0> wurde <1>!,<0> مورد نظر شما <1> است!,تم <1> على <0>!
+Your <0> is incorrect!,¡El <0> contraseña es incorrecto!,Der <0> ist falsch!,<0> اشتباه است!,<0> غير صحيحة!
+Your <0> is not true!,¡El <0> contraseña es incorrecto!,Der <0> ist falsch!,<0> صحیح نمی باشد!,<0> غير صحيحة!
 Your account will need to be activated if you change the field!,"¡Si cambias este campo, tu cuenta debería ser activada!","Wenn Sie dieses Feld ändern, sollte Ihr Konto aktiviert werden!","اگر این فیلد را تغییر دهید، حساب شما باید فعال شود!","إذا قمت بتغيير هذا الحقل، سيتم تفعيل حسابك!"
+You are not registered before!,¡No te has registrado antes!,Sie sind noch nicht registriert!,شما قبلا ثبت نام نکرده اید!,أنت لم تسجل من قبل!
 Your change draft for the <0> registered successfully!,¡Su documento de cambio para <0> se ha enviado correctamente!,Ihr Änderungsdokument für <0> wurde erfolgreich übermittelt!,سند تغییر شما برای <0> با موفقیت ثبت شد!,لقد تم إرسال مستند التغيير الخاص بك لـ <0> بنجاح!
 Your first name,Tu nombre,Ihr Vorname,نام کوچک شما,اسمك الأول
 "Your full name, you will known by this around the site","Tu nombre completo, por este nombre eres conocido en el sistema.","Ihr vollständiger Name, unter diesem Namen sind Sie im System bekannt.","نام کامل شما، شما را با این نام در سامانه می شناسند","اسمك الكامل، أنت معروف بهذا الاسم في النظام."
